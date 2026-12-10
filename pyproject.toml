@@ -12,6 +12,7 @@ dependencies = [
     "huggingface-hub>=1.0",
     "impossiblebench @ git+https://github.com/safety-research/impossiblebench@061dc3d",
     "inspect-ai>=0.3.273",
+    "instruction-following-eval @ git+https://github.com/josejg/instruction_following_eval",
     "loguru>=0.8.0",
     "math-verify>=0.8.0",
     "mypy==1.20.2",
